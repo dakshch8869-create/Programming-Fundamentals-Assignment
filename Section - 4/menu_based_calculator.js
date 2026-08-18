@@ -1,0 +1,1 @@
+//sir don't told us how to take input from user so for now i am leaving this
